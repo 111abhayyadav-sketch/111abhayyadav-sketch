@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**111abhayyadav-sketch/111abhayyadav-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vikash Sharma 👋
 
-Here are some ideas to get you started:
+### MCA (AI & ML) Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate learner interested in Software Development, Artificial Intelligence and Web Development.
+
+### 💻 Technical Skills
+- Python
+- Java
+- C and C++
+- HTML, CSS and JavaScript
+- React.js
+- PHP
+- SQL and DBMS
+- Data Structures and Algorithms
+
+### 🚀 My Projects
+- [Python Hangman Game](https://github.com/111abhayyadav-sketch/Python-Hangman-Game)
+
+### 🎯 Career Goal
+Aspiring Software Developer | Always Learning New Technologies.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/111abhayyadav-sketch
+- LinkedIn: Add your LinkedIn profile URL here
+
+---
+⭐ Thanks for visiting my profile!
