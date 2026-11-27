@@ -17,6 +17,7 @@ I'm a passionate learner interested in Software Development, Artificial Intellig
 
 ### 🚀 My Projects
 - [Python Hangman Game](https://github.com/111abhayyadav-sketch/Python-Hangman-Game)
+- - [Stock Portfolio Tracker](https://github.com/111abhayyadav-sketch/Stock-Portfolio-Tracker)
 
 ### 🎯 Career Goal
 Aspiring Software Developer | Always Learning New Technologies.
